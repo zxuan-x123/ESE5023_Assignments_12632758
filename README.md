@@ -28,3 +28,8 @@ HW2 from Lijh（98/100）
 
 
 
+Comemnts on HW4 Liyl(29/30)
+
+Good job！Your .pdf file is clearly! (+1p)
+
+2. A small problem, we usually do not change latitude limit although it has no land exceeding 60°N when we plot a global map. Also, two figures both lack x and y axis labels. (-2p)
